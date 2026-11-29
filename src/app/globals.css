@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --bg-canvas: #fdfbf5;
+  --bg-surface: #ffffff;
+  --bg-cream: #f6efe0;
+  --ink: #1c1b18;
+  --ink-muted: #5c5952;
+  --accent-yellow: #fbe073;
+  --accent-orange: #f28538;
+  --accent-crimson: #dc3b2e;
+  --accent-water: #2563eb;
+  --accent-sewer: #7c4a21;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-cream: var(--bg-cream);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent-yellow: var(--accent-yellow);
+  --color-accent-orange: var(--accent-orange);
+  --color-accent-crimson: var(--accent-crimson);
+  --font-sans: var(--font-ibm-plex-sans), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink);
+  font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;
+}
+
+.leaflet-container {
+  font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;
+  background-color: #f3ecdc;
+  z-index: 0;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  border: 1.5px solid #1c1b18;
+  box-shadow: 0 2px 8px rgba(28, 27, 24, 0.08);
+  background-color: #fdfbf5;
+  color: #1c1b18;
+}
+
+.leaflet-popup-tip {
+  background-color: #fdfbf5;
+  border-right: 1.5px solid #1c1b18;
+  border-bottom: 1.5px solid #1c1b18;
+  box-shadow: none;
+}

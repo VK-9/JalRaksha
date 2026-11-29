@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-1", "label": "North Collector Sewer (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8534, 22.7217], [75.8620, 22.7217]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-2", "label": "Central Upper Sewer — Close Run (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8562, 22.72065], [75.8594, 22.72065]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-3", "label": "Central Drain Line (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8534, 22.7173], [75.8620, 22.7173]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-4", "label": "South Outfall Sewer (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8534, 22.7155], [75.8620, 22.7155]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-5", "label": "West Lateral Sewer — Close Run (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.85506, 22.7174], [75.85506, 22.7202]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-6", "label": "Mid-East Drain (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8590, 22.7156], [75.8590, 22.7235]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-7", "label": "East Lateral Sewer — Close Run (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.86045, 22.7180], [75.86045, 22.7210]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "SL-8", "label": "West Perimeter Sewer (Simulated)", "type": "sewer_line", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8538, 22.7156], [75.8538, 22.7235]] }
+    }
+  ]
+}

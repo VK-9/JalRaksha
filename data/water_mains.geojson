@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-1", "label": "North Feeder Main (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8534, 22.7228], [75.8620, 22.7228]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-2", "label": "Central Upper Main (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8534, 22.7206], [75.8620, 22.7206]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-3", "label": "Central Lower Main (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8534, 22.7184], [75.8620, 22.7184]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-4", "label": "South Feeder Main (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8534, 22.7162], [75.8620, 22.7162]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-5", "label": "West Spine Main (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8550, 22.7156], [75.8550, 22.7235]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-6", "label": "Mid-West Branch (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8577, 22.7156], [75.8577, 22.7235]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-7", "label": "East Spine Main (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8604, 22.7156], [75.8604, 22.7235]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "WM-8", "label": "Sector B Connector (Simulated)", "type": "water_main", "synthetic": true },
+      "geometry": { "type": "LineString", "coordinates": [[75.8550, 22.7196], [75.8604, 22.7196]] }
+    }
+  ]
+}

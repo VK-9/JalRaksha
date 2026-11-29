@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "demo-ward-1",
+        "name": "Demo Ward",
+        "description": "Synthetic illustrative ward boundary (~1 km x 1 km)",
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [75.8528, 22.7151],
+            [75.8626, 22.7151],
+            [75.8626, 22.7241],
+            [75.8528, 22.7241],
+            [75.8528, 22.7151]
+          ]
+        ]
+      }
+    }
+  ]
+}
