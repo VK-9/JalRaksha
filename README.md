@@ -9,13 +9,13 @@ JalRaksha turns scattered citizen complaints (bad smell, discoloured tap water, 
 
 ---
 
-## Live Demo & Judge Walkthrough
+## Live Demo & Walkthrough
 
 - **Production URL:** *(Paste Vercel URL after deployment)*
 - **Citizen Portal (`/`):** Public, mobile-first (`100dvh`, zero-scroll), defaults to **हिंदी** with one-tap toggle to **EN**. No login or personal data required.
 - **Officer Console (`/officer`):** Passcode-gated ward dashboard *(passcode provided in submission notes)*.
 
-### 2-Minute Demo Flow for Judges
+### 2-Minute Demo Flow
 1. **Report as a Citizen (`/`):** Tap `शिकायत दर्ज करें →` (or toggle to `EN`), pick an area on the live OpenStreetMap ward map (or search a sector), tap quick issue chips or type a Hinglish/Hindi note (e.g., *"Paani mein badbu hai aur bacche ko ulti ho rahi hai"*), and submit.
 2. **Check Public Ward Status:** Tap **Check Water Distress Level** to view anonymised 48-hour counts, issue breakdown, and ward distress level (zero PII or raw text exposed).
 3. **Triage as a Ward Officer (`/officer`):** Sign in with the demo passcode, view the incoming citizen report on the map and feed, and click **`Simulate outbreak`** to trigger a realistic burst of synthetic complaints near a simulated sewer/water cross-connection zone.
