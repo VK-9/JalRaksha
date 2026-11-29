@@ -6,6 +6,9 @@ import { checkSubmissionRateLimit } from "@/lib/rateLimit";
 import { getSupabaseAdmin } from "@/lib/supabase";
 import { CreateComplaintRequestSchema } from "@/lib/types";
 
+// Gemini parsing runs inline; give the function room beyond the 6-12 s model call.
+export const maxDuration = 30;
+
 function getClientIp(request: NextRequest): string {
   const forwarded = request.headers.get("x-forwarded-for");
   if (forwarded) {
