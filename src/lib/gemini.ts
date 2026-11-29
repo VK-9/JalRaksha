@@ -45,6 +45,8 @@ const RESPONSE_SCHEMA = {
     },
     severity: {
       type: Type.INTEGER,
+      minimum: 1,
+      maximum: 3,
       description: "Severity score: 1 (low), 2 (medium), or 3 (high).",
     },
     illness_reported: {
@@ -60,6 +62,26 @@ const RESPONSE_SCHEMA = {
     "illness_reported",
   ],
 };
+
+/**
+ * Models occasionally answer with a severity outside the 1..3 range even when
+ * the schema says so (e.g. 4 for a strongly worded complaint). Clamp the value
+ * instead of throwing away an otherwise valid parse.
+ */
+function clampSeverity(value: unknown): unknown {
+  if (typeof value !== "object" || value === null) {
+    return value;
+  }
+  const record = value as Record<string, unknown>;
+  const severity = Number(record.severity);
+  if (!Number.isFinite(severity)) {
+    return value;
+  }
+  return {
+    ...record,
+    severity: Math.min(3, Math.max(1, Math.round(severity))),
+  };
+}
 
 function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
   return new Promise<T>((resolve, reject) => {
@@ -113,7 +135,7 @@ export async function parseComplaint(
     }
 
     const parsedJson: unknown = JSON.parse(text);
-    const validated = ParsedComplaintSchema.safeParse(parsedJson);
+    const validated = ParsedComplaintSchema.safeParse(clampSeverity(parsedJson));
     if (!validated.success) {
       return parseFallback(truncated, illnessHint);
     }

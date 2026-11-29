@@ -11,7 +11,7 @@ JalRaksha turns scattered citizen complaints (bad smell, discoloured tap water, 
 
 ## Live Demo & Walkthrough
 
-- **Production URL:** *(Paste Vercel URL after deployment)*
+- **Production URL:** https://jalraksha-indol.vercel.app
 - **Citizen Portal (`/`):** Public, mobile-first (`100dvh`, zero-scroll), defaults to **हिंदी** with one-tap toggle to **EN**. No login or personal data required.
 - **Officer Console (`/officer`):** Passcode-gated ward dashboard *(passcode provided in submission notes)*.
 
