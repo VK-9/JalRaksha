@@ -29,6 +29,11 @@
 
 html,
 body {
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
   background-color: var(--bg-canvas);
   color: var(--ink);
   font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;

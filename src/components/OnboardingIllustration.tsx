@@ -6,7 +6,7 @@ export function OnboardingIllustration() {
       xmlns="http://www.w3.org/2000/svg"
       role="img"
       aria-label="Ward map illustration showing pins for bad smell, dirty water, and illness"
-      className="mx-auto h-44 w-auto max-w-full sm:h-48"
+      className="mx-auto h-auto max-h-[24dvh] min-h-[112px] w-auto max-w-full sm:max-h-48"
     >
       {/* Soft warm halo behind map */}
       <ellipse cx="120" cy="108" rx="106" ry="78" fill="#F6EFE0" />

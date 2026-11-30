@@ -100,7 +100,7 @@ export default function OfficerLoginPage() {
                 autoComplete="current-password"
                 value={passcode}
                 onChange={(e) => setPasscode(e.target.value)}
-                placeholder="Enter ward officer passcode"
+                placeholder="•••••••• (demo passcode)"
                 className="min-h-[48px] w-full rounded-xl border-[1.5px] border-ink bg-cream py-2 pr-12 pl-3.5 text-base text-ink placeholder:text-ink-muted/75 focus:bg-surface focus:outline-2 focus:outline-offset-1 focus:outline-ink"
                 required
               />

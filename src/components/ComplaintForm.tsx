@@ -271,24 +271,24 @@ export function ComplaintForm({ wardPolygon }: ComplaintFormProps) {
         {step === "onboarding" && (
           <section className="flex min-h-0 flex-1 flex-col justify-between">
             {/* Squarish map illustration + bold headline */}
-            <div className="flex flex-1 flex-col items-center justify-center text-center">
+            <div className="flex min-h-0 flex-1 flex-col items-center justify-center text-center">
               <OnboardingIllustration />
 
-              <h2 className="mt-2 text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-[32px]">
+              <h2 className="mt-1.5 text-2xl font-extrabold leading-tight tracking-tight text-ink sm:text-[30px]">
                 {t.heroTitleLine1}
                 <br />
                 {t.heroTitleLine2}
               </h2>
 
-              <p className="mt-2 max-w-xs text-sm leading-snug text-ink-muted">
+              <p className="mt-1.5 max-w-xs text-xs leading-snug text-ink-muted sm:text-sm">
                 {t.heroSubtitle}
               </p>
 
               {/* 1 column, 3 rows — identical width & height with number + check */}
-              <div className="mt-4 grid w-full grid-cols-1 gap-2">
-                <div className="flex min-h-[46px] w-full items-center justify-between gap-3 rounded-xl border border-ink/70 bg-surface px-3.5 py-2">
+              <div className="mt-3 grid w-full grid-cols-1 gap-1.5 sm:gap-2">
+                <div className="flex min-h-[42px] w-full items-center justify-between gap-3 rounded-xl border border-ink/70 bg-surface px-3.5 py-1.5 sm:min-h-[46px]">
                   <div className="flex items-center gap-3">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-cream text-sm font-bold text-ink">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-cream text-xs font-bold text-ink sm:h-7 sm:w-7 sm:text-sm">
                       1
                     </span>
                     <span className="text-left text-sm font-medium text-ink">
@@ -298,9 +298,9 @@ export function ComplaintForm({ wardPolygon }: ComplaintFormProps) {
                   <StepCheckIcon />
                 </div>
 
-                <div className="flex min-h-[46px] w-full items-center justify-between gap-3 rounded-xl border border-ink/70 bg-surface px-3.5 py-2">
+                <div className="flex min-h-[42px] w-full items-center justify-between gap-3 rounded-xl border border-ink/70 bg-surface px-3.5 py-1.5 sm:min-h-[46px]">
                   <div className="flex items-center gap-3">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-cream text-sm font-bold text-ink">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-cream text-xs font-bold text-ink sm:h-7 sm:w-7 sm:text-sm">
                       2
                     </span>
                     <span className="text-left text-sm font-medium text-ink">
@@ -310,9 +310,9 @@ export function ComplaintForm({ wardPolygon }: ComplaintFormProps) {
                   <StepCheckIcon />
                 </div>
 
-                <div className="flex min-h-[46px] w-full items-center justify-between gap-3 rounded-xl border border-ink/80 bg-accent-yellow px-3.5 py-2">
+                <div className="flex min-h-[42px] w-full items-center justify-between gap-3 rounded-xl border border-ink/80 bg-accent-yellow px-3.5 py-1.5 sm:min-h-[46px]">
                   <div className="flex items-center gap-3">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-surface/65 text-sm font-bold text-ink">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-surface/65 text-xs font-bold text-ink sm:h-7 sm:w-7 sm:text-sm">
                       3
                     </span>
                     <span className="text-left text-sm font-semibold text-ink">
@@ -325,8 +325,8 @@ export function ComplaintForm({ wardPolygon }: ComplaintFormProps) {
             </div>
 
             {/* Clean privacy line (no mobile icon) + Start CTA + Distress link */}
-            <div className="mt-3 shrink-0">
-              <div className="mb-3 rounded-xl bg-cream px-4 py-2.5 text-center text-sm font-medium text-ink-muted">
+            <div className="mt-2 shrink-0">
+              <div className="mb-2 rounded-xl bg-cream px-4 py-2 text-center text-xs font-medium text-ink-muted sm:text-sm">
                 {t.privacyNote}
               </div>
 
@@ -336,7 +336,7 @@ export function ComplaintForm({ wardPolygon }: ComplaintFormProps) {
                   setError(null);
                   setStep("map");
                 }}
-                className="min-h-[48px] w-full cursor-pointer rounded-xl border-[1.5px] border-ink bg-accent-orange px-4 py-3 text-base font-bold text-ink transition-colors hover:bg-[#e27628]"
+                className="min-h-[46px] w-full cursor-pointer rounded-xl border-[1.5px] border-ink bg-accent-orange px-4 py-2.5 text-base font-bold text-ink transition-colors hover:bg-[#e27628] sm:min-h-[48px]"
               >
                 {t.startButton}
               </button>
@@ -344,7 +344,7 @@ export function ComplaintForm({ wardPolygon }: ComplaintFormProps) {
               <button
                 type="button"
                 onClick={() => setStep("status")}
-                className="mt-2 min-h-[38px] w-full cursor-pointer text-sm font-semibold text-ink underline underline-offset-4 hover:text-accent-orange"
+                className="mt-1.5 min-h-[36px] w-full cursor-pointer text-sm font-semibold text-ink underline underline-offset-4 hover:text-accent-orange"
               >
                 {t.checkDistressLink}
               </button>
